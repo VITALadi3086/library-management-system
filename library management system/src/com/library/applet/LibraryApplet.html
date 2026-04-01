@@ -1,0 +1,24 @@
+<!--
+    Applet HTML Tag - Syllabus: Applet HTML Tags & Attributes
+    Note: Applets are deprecated. Use appletviewer to test.
+-->
+<html>
+<head>
+    <title>Library Applet</title>
+</head>
+<body>
+    <h1>Library Management - Applet Demo</h1>
+    
+    <!-- Applet tag with attributes -->
+    <applet code="com.library.applet.LibraryApplet.class" 
+            archive="library.jar"
+            width="600" 
+            height="400"
+            alt="Library Search Applet"
+            codebase=".">
+        <param name="library_name" value="Central Library">
+        <param name="max_results" value="10">
+        Your browser does not support Java Applets.
+    </applet>
+</body>
+</html>
